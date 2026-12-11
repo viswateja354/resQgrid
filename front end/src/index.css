@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-teal: #0D9488;
+
+  --color-cat-accident: #7C3AED;
+  --color-on-cat-accident: #FFFFFF;
+  --color-cat-traffic: #F59E0B;
+  --color-on-cat-traffic: #0F172A;
+  --color-cat-medical: #059669;
+  --color-on-cat-medical: #1C1C1C;
+  --color-cat-fire: #DC2626;
+  --color-on-cat-fire: #FFFFFF;
+  --color-cat-flood: #2563EB;
+  --color-on-cat-flood: #FFFFFF;
+  --color-cat-collapse: #EA580C;
+  --color-on-cat-collapse: #212121;
+  --color-cat-hazmat: #C026D3;
+  --color-on-cat-hazmat: #FFFFFF;
+  --color-cat-supplies: #0891B2;
+  --color-on-cat-supplies: #1E1E1E;
+
+  --color-status-critical: #DC2626;
+  --color-on-status-critical: #FFFFFF;
+  --color-status-high: #EA580C;
+  --color-on-status-high: #212121;
+  --color-status-moderate: #FBBF24;
+  --color-on-status-moderate: #0F172A;
+  --color-status-resolved: #059669;
+  --color-on-status-resolved: #1C1C1C;
+
+  --color-light-primary: #00685F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #008378;
+  --color-light-on-primary-container: #F4FFFC;
+  --color-light-secondary: #3F6560;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C2EBE3;
+  --color-light-on-secondary-container: #173D38;
+  --color-light-tertiary: #924628;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #B05E3D;
+  --color-light-on-tertiary-container: #FFFBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F5FAF8;
+  --color-light-on-background: #171D1C;
+  --color-light-surface: #F5FAF8;
+  --color-light-surface-dim: #D6DBD9;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F0F5F2;
+  --color-light-surface-container: #EAEFED;
+  --color-light-surface-container-high: #E4E9E7;
+  --color-light-surface-container-highest: #DEE4E1;
+  --color-light-on-surface: #171D1C;
+  --color-light-surface-variant: #D8E5E2;
+  --color-light-on-surface-variant: #3D4947;
+  --color-light-outline: #6D7A77;
+  --color-light-outline-variant: #BCC9C6;
+  --color-light-inverse-surface: #2C3130;
+  --color-light-inverse-on-surface: #EDF2F0;
+  --color-light-inverse-primary: #6BD8CB;
+
+  --color-dark-primary: #6BD8CB;
+  --color-dark-on-primary: #003732;
+  --color-dark-primary-container: #29A195;
+  --color-dark-on-primary-container: #00211D;
+  --color-dark-secondary: #A6CFC8;
+  --color-dark-on-secondary: #0E3632;
+  --color-dark-secondary-container: #274D48;
+  --color-dark-on-secondary-container: #C2EBE3;
+  --color-dark-tertiary: #FFB59A;
+  --color-dark-on-tertiary: #591C02;
+  --color-dark-tertiary-container: #D27956;
+  --color-dark-on-tertiary-container: #390E00;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0F1413;
+  --color-dark-on-background: #DEE4E1;
+  --color-dark-surface: #0F1413;
+  --color-dark-surface-dim: #0F1413;
+  --color-dark-surface-bright: #353A39;
+  --color-dark-surface-container-lowest: #0A0F0E;
+  --color-dark-surface-container-low: #171D1C;
+  --color-dark-surface-container: #1B2120;
+  --color-dark-surface-container-high: #262B2A;
+  --color-dark-surface-container-highest: #303635;
+  --color-dark-on-surface: #DEE4E1;
+  --color-dark-surface-variant: #3D4947;
+  --color-dark-on-surface-variant: #BCC9C6;
+  --color-dark-outline: #879391;
+  --color-dark-outline-variant: #3D4947;
+  --color-dark-inverse-surface: #DEE4E1;
+  --color-dark-inverse-on-surface: #2C3130;
+  --color-dark-inverse-primary: #006A61;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Schibsted Grotesk", sans-serif;
+  --font-headline: "Schibsted Grotesk", sans-serif;
+  --font-title: "Schibsted Grotesk", sans-serif;
+  --font-body: "Reddit Sans", sans-serif;
+  --font-label: "Reddit Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 40px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 800;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 800;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 500;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 19px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 500;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 700;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 600;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 600;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-bar-fill: 240ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-bar-fill: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

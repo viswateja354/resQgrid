@@ -1,0 +1,6 @@
+{
+  "name": "ResQGrid",
+  "description": "Emergency Response & Resource Coordination — Multimodal AI emergency reporting, GPS pinpointing, and live multi-agency dispatch dashboard.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
